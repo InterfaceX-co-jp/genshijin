@@ -30,6 +30,6 @@
     "README.md"
   ],
   "dependencies": {
-    "cross-spawn": "^7.0.6"
+    "cross-spawn": "^8.0.0"
   }
 }
